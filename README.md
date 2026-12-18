@@ -1,4 +1,4 @@
-# Task 4 – Sales Performance Dashboard
+# Sales Performance Dashboard
 
 ## Project Overview
 This project focuses on creating an interactive Sales Performance Dashboard using Tableau.
